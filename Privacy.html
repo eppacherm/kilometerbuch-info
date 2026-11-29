@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kilometerbuch – Privacy policy</title>
+<style>
+body{margin:0 auto;max-width:760px;padding:32px 18px;font:16px/1.6 system-ui,sans-serif;color:#13242e;background:#fff}
+h1{font-size:30px;line-height:1.15}h2{font-size:20px;margin-top:30px}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid #ddd;padding:8px 6px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<p><a href="Datenschutz.html">Deutsch</a> · English</p>
+<h1>Privacy policy for the app “Kilometerbuch”</h1>
+<p>As of: 28 November 2026. The German version is the binding one.</p>
+
+<h2>1. Controller</h2>
+<p>Martin Eppacher (private person)<br>
+Obergasse 76, 39032 Sand in Taufers (Campo Tures), Italy<br>
+E-mail: <a href="mailto:tyrol.photo@gmail.com">tyrol.photo@gmail.com</a></p>
+
+<h2>2. Principle</h2>
+<p>Kilometerbuch is a mileage log for your own phone. There is no user account with the publisher and no server of the publisher. The publisher receives no trips, locations or other data. There is no advertising, no analytics or tracking service and no sale of data.</p>
+
+<h2>3. Data on the phone</h2>
+<ul>
+<li><b>Location:</b> precise location (GPS), also when the app is closed or not in use, but only while one of the cars chosen by the user is connected via Bluetooth. Purpose: route, kilometres, motorway and toll share, start and destination address.</li>
+<li><b>Bluetooth:</b> name and address of the paired devices, to recognise the chosen car.</li>
+<li><b>Entries:</b> kind of trip, project or customer, purpose, odometer, vehicle details, fuel and charging costs, photos or PDFs of receipts, home and work place.</li>
+</ul>
+<p>All data is stored encrypted in the app (SQLCipher, key in the Android Keystore). Android’s cloud backup is switched off. Uninstalling the app deletes all data on the phone; single trips can be discarded in the app.</p>
+
+<h2>4. Storage chosen by the user</h2>
+<p>The Excel workbooks, receipts and routes (GPX) are only stored where the user sets it up: in a folder on the phone, in OneDrive/SharePoint (Microsoft) or in Google Drive (only in the folder “Kilometerbuch”, permission <code>drive.file</code>). Sign-in happens directly with the provider; the app only keeps an encrypted sign-in token on the phone. The privacy terms of Microsoft or Google apply to this storage. The optional backup is encrypted with a password of the user (AES-256) that the publisher does not know.</p>
+
+<h2>5. Requests to map services</h2>
+<p>For the following functions the app sends data without name and without any user identifier, encrypted (HTTPS), to public services. As with every internet connection, the service sees the IP address.</p>
+<table>
+<tr><th>Service</th><th>Sent</th><th>Purpose</th></tr>
+<tr><td>Valhalla (FOSSGIS e.V., Germany)</td><td>route of a trip; when adding a trip, start and destination</td><td>roads, motorway, toll, km proposal</td></tr>
+<tr><td>Geocoder of the device (Google), otherwise Nominatim (OpenStreetMap Foundation)</td><td>start and destination position</td><td>address</td></tr>
+<tr><td>Photon (komoot GmbH, Germany)</td><td>destination or stop positions rounded to about 10 m; when adding a trip, the address typed</td><td>proposals for companies, fuel stations and addresses</td></tr>
+<tr><td>OpenFreeMap</td><td>map area shown</td><td>map images</td></tr>
+<tr><td>NHTSA vPIC (USA), Wikidata (Wikimedia Foundation, USA)</td><td>only the car make</td><td>proposals for make and model</td></tr>
+</table>
+<p>The legal basis is Art. 6(1)(b) GDPR (use of the function the user asked for) or (f) (legitimate interest in address and route). Services in the USA may mean a transfer to a third country; only the car make is sent there.</p>
+
+<h2>5a. Voice input</h2>
+<p>When you tap the microphone (purpose, visited place), the app opens the speech recognition of the phone, e.g. from Google.
+The app itself records no sound and only receives the recognised text. Whether your voice is sent to the provider of the
+speech recognition depends on its settings (with an offline language installed it stays on the device).
+Nothing is recognised without a tap on the microphone.</p>
+
+<h2>6. Permissions</h2>
+<p>Location (also in the background), Bluetooth, notifications, start after the phone is switched on, internet. Every permission can be withdrawn in the Android settings; automatic recording then no longer works.</p>
+
+<h2>7. Rights</h2>
+<p>As the publisher receives no data, it is entirely in the hands of the user. For questions, access, correction or deletion, contact the address above. You have the right to lodge a complaint with a data protection authority; in Italy the Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+<h2>8. Changes</h2>
+<p>If the app changes so that other data is sent, this page is updated beforehand.</p>
+</body>
+</html>
