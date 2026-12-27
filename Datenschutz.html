@@ -13,38 +13,45 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 <body>
 <p>Deutsch · <a href="Privacy.html">English</a></p>
 <h1>Datenschutzerklärung für die App „KmLog“</h1>
-<p>Stand: 28.11.2026</p>
+<p>Stand: 27.12.2026</p>
 
 <h2>1. Verantwortlich</h2>
-<p>Martin Eppacher (Privatperson)<br>
-Obergasse 76, 39032 Sand in Taufers, Italien<br>
+<p>Martin Eppacher (Privatperson), Italien<br>
 E-Mail: <a href="mailto:tyrol.photo@gmail.com">tyrol.photo@gmail.com</a></p>
+<p>Anfragen zum Datenschutz bitte an diese E-Mail-Adresse. Weitere Angaben zum Anbieter der Fassung aus Google Play stehen dort im Eintrag der App.</p>
 
 <h2>2. Grundsatz</h2>
-<p>KmLog ist ein Fahrtenbuch für das eigene Handy. Es gibt kein Benutzerkonto beim Herausgeber und keinen Server des Herausgebers. Der Herausgeber erhält keine Fahrten, Standorte oder sonstigen Daten. Es gibt keine Werbung, keine Analyse- oder Tracking-Dienste und keinen Verkauf von Daten.</p>
+<p>KmLog ist ein Fahrtenbuch für das eigene Handy. Es gibt kein Benutzerkonto beim Herausgeber und keinen Server des Herausgebers. Der Herausgeber erhält keine Fahrten, Standorte oder Eingaben. Es gibt keine Werbung, keine Analyse- oder Tracking-Dienste und keinen Verkauf von Daten.</p>
 
 <h2>3. Daten auf dem Handy</h2>
 <ul>
 <li><b>Standort:</b> genauer Standort (GPS), auch wenn die App geschlossen ist oder nicht verwendet wird, aber nur solange eines der vom Benutzer gewählten Autos über Bluetooth verbunden ist. Zweck: Strecke, Kilometer, Autobahn- und Mautanteil, Start- und Zieladresse.</li>
 <li><b>Bluetooth:</b> Name und Adresse der gekoppelten Geräte, um das gewählte Auto zu erkennen.</li>
-<li><b>Eingaben:</b> Art der Fahrt, Projekt oder Kunde, Zweck, Kilometerstand, Fahrzeugangaben, Tank- und Ladekosten, Fotos oder PDF von Belegen, Zuhause und Arbeitsort.</li>
+<li><b>Eingaben:</b> Art der Fahrt, Projekt oder Kunde, Zweck, Kilometerstand, Fahrzeugangaben, Tank- und Ladekosten, Fotos oder PDF von Belegen (auch Zug-, Bus- und Flugtickets), Zuhause und Arbeitsort, gespeicherte Firmen und Orte.</li>
+<li><b>Fahrer und Firma:</b> Vor- und Nachname, auf Wunsch Firma und Adresse aus der Einrichtung. Sie stehen im Kopf der PDF-Ausdrucke.</li>
+<li><b>Daten Dritter:</b> Namen von Kunden und Firmen, die der Benutzer einträgt. Sie bleiben beim Benutzer; der Herausgeber erhält sie nicht.</li>
+<li><b>Geteilte Orte:</b> Teilt der Benutzer einen Ort aus einer Karten-App mit KmLog, übernimmt die App nur Name und Adresse als Text. Den Link öffnet sie nicht.</li>
 </ul>
 <p>Alle Daten liegen verschlüsselt in der App (SQLCipher, Schlüssel im Android Keystore). Die Android-Sicherung in die Cloud ist ausgeschaltet. Durch Deinstallieren der App werden alle Daten auf dem Handy gelöscht; einzelne Fahrten lassen sich in der App verwerfen.</p>
 
 <h2>4. Ablage, die der Benutzer wählt</h2>
-<p>Die Excel-Tabellen, Belege und Routen (GPX) werden nur dort abgelegt, wo der Benutzer es einstellt: in einem Ordner am Handy, in OneDrive/SharePoint (Microsoft) oder in Google Drive (nur im Ordner „Kilometerbuch“, Recht <code>drive.file</code>). Die Anmeldung erfolgt direkt beim jeweiligen Anbieter; die App speichert nur ein verschlüsseltes Anmeldezeichen am Handy. Für diese Ablage gelten die Datenschutzbestimmungen von Microsoft bzw. Google. Die optionale Sicherung ist mit einem Passwort des Benutzers verschlüsselt (AES-256), das der Herausgeber nicht kennt.</p>
+<p>Die Excel-Tabellen, PDF-Fahrtenbücher, Belege und Routen (GPX) werden nur dort abgelegt, wo der Benutzer es einstellt: in einem Ordner am Handy, in OneDrive/SharePoint (Microsoft) oder in Google Drive (nur im Ordner „Kilometerbuch“, Recht <code>drive.file</code>). Die Anmeldung erfolgt direkt beim jeweiligen Anbieter; die App speichert nur ein verschlüsseltes Anmeldezeichen am Handy. Für diese Ablage gelten die Datenschutzbestimmungen von Microsoft bzw. Google. Die optionale Sicherung ist mit einem Passwort des Benutzers verschlüsselt (AES-256), das der Herausgeber nicht kennt.</p>
+<p><b>Microsoft-Berechtigung:</b> Die App fragt „Files.ReadWrite.All“ an, weil sie auch in Ordner schreiben können muss, die andere mit dem Benutzer teilen (z. B. SharePoint). Sie liest und schreibt nur im gewählten Ordner.</p>
+<p><b>Google Drive:</b> Daten aus Google Drive verwendet die App nur, um die Dateien des Benutzers dort abzulegen und zu lesen. Sie werden nicht für Werbung verwendet und nicht an Dritte weitergegeben.</p>
+<p><b>Gemeinsame Ordner:</b> Wählt der Benutzer einen Ordner, den er mit anderen teilt, sehen diese Personen seine Tabellen, Belege und PDFs dort. Genaue Angaben zu Privatfahrten liegen in diesem Ordner nur verschlüsselt in der Sicherung. Die Seite „KmLog-Auswertung“ für Verwalter läuft offline im Browser und sendet nichts.</p>
+<p><b>Arbeitgeber:</b> Gibt der Benutzer seine Dateien an den Arbeitgeber weiter oder legt er sie in dessen Ordner, ist der Arbeitgeber für diese Daten verantwortlich. In Italien gilt dafür Art. 4 des Arbeitnehmerstatuts (Gesetz 300/1970).</p>
 
 <h2>5. Anfragen an Kartendienste</h2>
 <p>Für folgende Funktionen sendet die App Daten ohne Namen und ohne Kennung des Benutzers verschlüsselt (HTTPS) an öffentliche Dienste. Wie bei jeder Internetverbindung sieht der Dienst dabei die IP-Adresse.</p>
 <table>
 <tr><th>Dienst</th><th>Gesendet</th><th>Zweck</th></tr>
-<tr><td>Valhalla (FOSSGIS e.V., Deutschland)</td><td>Strecke einer Fahrt; beim Nachtragen Start und Ziel</td><td>Straßen, Autobahn, Maut, km-Vorschlag</td></tr>
+<tr><td>Valhalla (FOSSGIS e.V., Deutschland)</td><td>Strecke einer Fahrt; beim Nachtragen Start, Ziel und bis zu 5 Zwischenstopps</td><td>Straßen, Autobahn, Maut, km-Vorschlag</td></tr>
 <tr><td>Geocoder des Geräts (Google), ersatzweise Nominatim (OpenStreetMap Foundation)</td><td>Start- und Zielposition</td><td>Adresse</td></tr>
-<tr><td>Photon (komoot GmbH, Deutschland)</td><td>auf etwa 10 m gerundete Zielposition bzw. Haltepositionen; beim Nachtragen die eingegebene Adresse</td><td>Firmen-, Tankstellen- und Adressvorschläge</td></tr>
+<tr><td>Photon (komoot GmbH, Deutschland)</td><td>auf etwa 10 m gerundete Zielposition bzw. Haltepositionen; bei der Suche nach Adressen und Firmen der eingegebene Text, dazu als Hinweis eine auf etwa 10 km gerundete Position</td><td>Firmen-, Tankstellen- und Adressvorschläge</td></tr>
 <tr><td>OpenFreeMap</td><td>angezeigter Kartenausschnitt</td><td>Kartenbilder</td></tr>
 <tr><td>NHTSA vPIC (USA), Wikidata (Wikimedia Foundation, USA)</td><td>nur die Automarke</td><td>Vorschläge für Marke und Modell</td></tr>
 </table>
-<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Nutzung der vom Benutzer gewünschten Funktion) bzw. lit. f (berechtigtes Interesse an Adresse und Strecke). Bei Diensten in den USA kann eine Übermittlung in ein Drittland vorliegen; übermittelt wird dort nur die Automarke.</p>
+<p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Nutzung der vom Benutzer gewünschten Funktion) bzw. lit. f (berechtigtes Interesse an Adresse und Strecke). An NHTSA und Wikidata in den USA wird nur die Automarke übermittelt. Der Geocoder des Geräts ist ein Dienst von Google; dabei kann eine Position auch außerhalb der EU verarbeitet werden. Es gilt die Datenschutzerklärung von Google.</p>
 
 <h2>5a. Spracheingabe</h2>
 <p>Beim Tipp auf das Mikrofon (Zweck, besuchter Ort) öffnet die App die Spracherkennung des Handys, z. B. von Google.
@@ -52,11 +59,27 @@ Die App selbst nimmt keinen Ton auf und erhält nur den erkannten Text. Ob die S
 Spracherkennung übertragen wird, hängt von dessen Einstellungen ab (bei installierter Offline-Sprache bleibt sie am Gerät).
 Ohne Tipp auf das Mikrofon wird nichts erkannt.</p>
 
+<h2>5b. Belege lesen</h2>
+<p>Beim Eintragen von Tanken oder Laden kann ein Beleg oder die Anzeige einer Ladesäule fotografiert werden, bei Reisen ein Zug-, Bus- oder Flugticket. Der Scanner
+stammt aus den Google Play-Diensten am Handy; die Texterkennung (Google ML Kit) läuft mit einem Modell in der App am Gerät,
+das Bild und der erkannte Text werden dafür nicht übertragen. ML Kit sendet Google technische Angaben ohne Bezug zum Inhalt
+(Gerätemodell, Android- und App-Version, Leistungswerte) für Diagnose und Verbesserung. Gespeichert wird der Beleg nur,
+wenn der Benutzer die Eingabe speichert.</p>
+
+<h2>5c. Kauf und Updates über Google Play</h2>
+<p>In der Fassung aus Google Play laufen Kauf, Zahlung und Rechnung vollständig über Google. Die App erfährt von Google Play nur, ob eine Freischaltung aktiv ist, und merkt sich das am Handy. Zahlungsdaten erhält sie nicht. Der Herausgeber sieht in seiner Google-Verkaufsübersicht die Bestellungen, soweit Google sie anzeigt (z. B. Bestellnummer, Land, Betrag), und verwendet sie nur für Abrechnung, Erstattungen und Steuer. Ob es eine neue Version gibt, fragt die App bei Google Play ab.</p>
+
+<h2>5d. Speicherdauer</h2>
+<p>Daten am Handy bleiben, bis der Benutzer sie löscht oder die App entfernt. Genaue Angaben zu Privatfahrten lassen sich nach einer einstellbaren Frist am Handy löschen. Von der verschlüsselten Sicherung behält die App die letzten 3. Die monatlichen PDF-Fahrtenbücher löscht die App nie, weil sie aufbewahrungspflichtig sind (z. B. Deutschland 10, Österreich 7 Jahre); die Frist zu beachten ist Sache des Benutzers.</p>
+
 <h2>6. Berechtigungen</h2>
 <p>Standort (auch im Hintergrund), Bluetooth, Benachrichtigungen, Start nach dem Einschalten des Handys, Internet. Jede Berechtigung lässt sich in den Android-Einstellungen entziehen; die automatische Aufzeichnung funktioniert dann nicht mehr.</p>
 
 <h2>7. Rechte</h2>
-<p>Da der Herausgeber keine Daten erhält, liegen sie vollständig in der Hand des Benutzers. Für Fragen, Auskunft, Berichtigung oder Löschung wenden Sie sich an die oben genannte Adresse. Sie haben das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde, in Italien beim Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+<p>Die Fahrten und Eingaben liegen vollständig in der Hand des Benutzers. Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch. Schreiben Sie dafür an die oben genannte E-Mail-Adresse. Sie haben das Recht auf Beschwerde bei einer Datenschutzaufsichtsbehörde, in Italien beim Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+<h2>7a. Mindestalter</h2>
+<p>Die App ist nicht für Personen unter 16 Jahren gedacht.</p>
 
 <h2>8. Änderungen</h2>
 <p>Ändert sich die App so, dass andere Daten gesendet werden, wird diese Seite vorher angepasst.</p>
